@@ -1,0 +1,1 @@
+Enlace a la maqueta de vistas: https://carloosvii.github.io/Mobile-Computing/trabajo_final/maqueta/
